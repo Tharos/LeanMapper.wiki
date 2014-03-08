@@ -1,0 +1,2 @@
+# Injektování závislostí do entit
+

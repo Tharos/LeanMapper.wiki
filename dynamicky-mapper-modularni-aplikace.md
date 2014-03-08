@@ -1,0 +1,2 @@
+# Dynamický mapper, modulární aplikace
+

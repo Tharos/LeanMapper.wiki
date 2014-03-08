@@ -1,0 +1,2 @@
+# Přiřazování entit pomocí ID
+

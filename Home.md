@@ -4,28 +4,28 @@ Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora
 
 # Lean Mapper
 
-- Co je Lean Mapper (úvod)
-- Quick start
+- [[Co je Lean Mapper (úvod)|co-je-lean-mapper-uvod]]
+- [[Quick start|quick-start]]
 - Dokumentace
-	- ORM, Lean Mapper a Data Mapper
-	- Entity
-	- Repositáře
-	- Filtry
-	- IMapper
-	- IEntityFactory
-	- Systém událostí
-	- Reflexe entity, význam a možná využití
-	- Integrace Lean Mapperu do aplikace
-	- Entity „pod pokličkou“, význam tříd Row a Result
-	- Cache a její invalidace
+	- [[ORM, Lean Mapper a Data Mapper|orm-lean-mapper-a-data-mapper]]
+	- [[Entity|entity]]
+	- [[Repositáře|repositare]]
+	- [[Filtry|filtry]]
+	- [[IMapper|imapper]]
+	- I[[Entity|entity]]Factory
+	- [[Systém událostí|system-udalosti]]
+	- [[Reflexe entity, význam a možná využití|reflexe-entity-vyznam-a-mozna-vyuziti]]
+	- [[Integrace Lean Mapperu do aplikace|integrace-lean-mapperu-do-aplikace]]
+	- [[Entity|entity]] „pod pokličkou“, význam tříd Row a Result
+	- [[Cache a její invalidace|cache-a-jeji-invalidace]]
 - Ukázky použití a zajímavá řešení
-    - Stromové struktury
-    - Přiřazování entit pomocí ID
-    - Persistence entity do více tabulek
-    - Dědičnost entit, parciální entity
-    - Single table inheritance
-    - Překladový systém
-    - Multiinserty
-    - Dynamický mapper, modulární aplikace
-    - CamelCase to under_score mapper
-    - Injektování závislostí do entit
+    - [[Stromové struktury|stromove-struktury]]
+    - [[Přiřazování entit pomocí ID|prirazovani-entit-pomoci-id]]
+    - [[Persistence entity do více tabulek|persistence-entity-do-vice-tabulek]]
+    - [[Dědičnost entit, parciální entity|dedicnost-entit-parcialni-entity]]
+    - [[Single table inheritance|single-table-inheritance]]
+    - [[Překladový systém|prekladovy-system]]
+    - [[Multiinserty|multiinserty]]
+    - [[Dynamický mapper, modulární aplikace|dynamicky-mapper-modularni-aplikace]]
+    - [[CamelCase to under_score mapper|camelcase-to-under-score-mapper]]
+    - [[Injektování závislostí do entit|injektovani-zavislosti-do-entit]]

@@ -1,0 +1,2 @@
+# Dědičnost entit, parciální entity
+

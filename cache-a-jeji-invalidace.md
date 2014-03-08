@@ -1,0 +1,2 @@
+# Cache a její invalidace
+
