@@ -12,7 +12,7 @@ Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora
 	- [[Repositáře|repositare]]
 	- [[Filtry|filtry]]
 	- [[IMapper|imapper]]
-	- I[[IEntityFactory|ientityfactory]]
+	- [[IEntityFactory|ientityfactory]]
 	- [[Systém událostí|system-udalosti]]
 	- [[Reflexe entity, význam a možná využití|reflexe-entity-vyznam-a-mozna-vyuziti]]
 	- [[Integrace Lean Mapperu do aplikace|integrace-lean-mapperu-do-aplikace]]
