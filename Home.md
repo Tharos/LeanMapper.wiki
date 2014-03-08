@@ -4,7 +4,7 @@ Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora
 
 # Lean Mapper
 
-- [[Co je Lean Mapper (úvod)|co-je-lean-mapper-uvod]]
+- [[Co je Lean Mapper (úvod)|co-je-lean-mapper]]
 - [[Quick start|quick-start]]
 - Dokumentace
 	- [[ORM, Lean Mapper a Data Mapper|orm-lean-mapper-a-data-mapper]]
@@ -12,11 +12,11 @@ Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora
 	- [[Repositáře|repositare]]
 	- [[Filtry|filtry]]
 	- [[IMapper|imapper]]
-	- I[[Entity|entity]]Factory
+	- I[[IEntityFactory|ientityfactory]]
 	- [[Systém událostí|system-udalosti]]
 	- [[Reflexe entity, význam a možná využití|reflexe-entity-vyznam-a-mozna-vyuziti]]
 	- [[Integrace Lean Mapperu do aplikace|integrace-lean-mapperu-do-aplikace]]
-	- [[Entity|entity]] „pod pokličkou“, význam tříd Row a Result
+	- [[Entity „pod pokličkou“, význam tříd Row a Result|entity-pod-poklickou.md]]
 	- [[Cache a její invalidace|cache-a-jeji-invalidace]]
 - Ukázky použití a zajímavá řešení
     - [[Stromové struktury|stromove-struktury]]
