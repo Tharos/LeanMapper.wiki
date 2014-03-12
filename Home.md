@@ -29,3 +29,4 @@ Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora
     - [[Dynamický mapper, modulární aplikace|dynamicky-mapper-modularni-aplikace]]
     - [[CamelCase to under_score mapper|camelcase-to-under-score-mapper]]
     - [[Injektování závislostí do entit|injektovani-zavislosti-do-entit]]
+    - [[Správa jednoduchých vazeb|správa-jednoduchých-vazeb]]
