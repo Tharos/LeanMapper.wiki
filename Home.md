@@ -1,6 +1,6 @@
 Cílem Lean Mapper Wiki dokumentace je postupně zdokumentovat celou tuto knihovnu v její aktuální stabilní verzi.
 
-Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora knihovny psát dokumentaci je jakýkoliv příspěvek **maximálně vítán**. Máte-li čas a chuť přispět, je to skvělé! Přesně pro vás je pak [[zde stránka|jak-prispivat]] zaměřená na to, jak to nejlépe udělat.
+Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora knihovny psát dokumentaci je jakýkoliv příspěvek **maximálně vítán**. Máte-li čas a chuť přispět, je to skvělé! Přesně pro vás je pak [[zde stránka|jak-prispivat]] ([[Diskuze|jak-prispivat-diskuze]]) zaměřená na to, jak to nejlépe udělat.
 
 # Lean Mapper
 
