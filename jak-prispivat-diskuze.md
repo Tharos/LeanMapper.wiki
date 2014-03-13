@@ -3,7 +3,7 @@
 
 **Achtan, Thursday 13 March 2014 14:26 **
 
-Mebolo by idealnejsie pouzivat issue na diskusiu, tam sa komentare pisu ovela pohodlnejsie :)
+Nebolo by idealnejsie pouzivat issue na diskusiu, tam sa komentare pisu ovela pohodlnejsie :)
 
 -----
 
