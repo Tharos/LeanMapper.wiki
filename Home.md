@@ -16,7 +16,7 @@ Do Wiki může přispívat kdokoliv a vzhledem k dlouhodobé neschopnosti autora
 	- [[Systém událostí|system-udalosti]]
 	- [[Reflexe entity, význam a možná využití|reflexe-entity-vyznam-a-mozna-vyuziti]]
 	- [[Integrace Lean Mapperu do aplikace|integrace-lean-mapperu-do-aplikace]]
-	- [[Entity „pod pokličkou“, význam tříd Row a Result|entity-pod-poklickou.md]]
+	- [[Entity „pod pokličkou“, význam tříd Row a Result|entity-pod-poklickou]]
 	- [[Cache a její invalidace|cache-a-jeji-invalidace]]
 - Ukázky použití a zajímavá řešení
     - [[Stromové struktury|stromove-struktury]]
