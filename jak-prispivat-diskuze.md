@@ -1,7 +1,7 @@
 # Jak přispívat – diskuze
 
 
-**Achtan, Thursday 13 March 2014 14:26 **
+**Achtan, Thursday 13 March 2014 14:26**
 
 Nebolo by idealnejsie pouzivat issue na diskusiu, tam sa komentare pisu ovela pohodlnejsie :)
 
