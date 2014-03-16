@@ -1,7 +1,5 @@
 # Jak přispívat
 
-[[(Zobrazit diskuzi ke stránce)|jak-prispivat-diskuze]]
-
 Podle nejlepšího vědomí a svědomí. :)
 
 
@@ -9,7 +7,7 @@ Podle nejlepšího vědomí a svědomí. :)
 
 - Jako značkovací jazyk používejme prosím [GitHub Flavored Markdown](http://github.github.com/github-flavored-markdown/).
 
-- Pokud byste se chtěli pobavit o obsahu nějaké stránky, založte prosím samostatnou stránku pojmenovanou shodně s diskutovanou, jen s dovětkem *diskuze*, a vytvořte prosím na vytvořenou stránku odkaz jak v Home.md, tak i na diskutované stránce. V takto vytvořené stránce pak můžeme vést diskuzi. Pro ukázku takové diskuze nemusíme chodit daleko, viz [[diskuze k této stránce|jak-prispivat-diskuze]].
+- Pokud byste se chtěli pobavit o obsahu nějaké stránky, vytvořte prosím pro takovou diskuzi GitHub issue a označte ji štítkem **wiki**.
 
 
 ## Tipy, jak si přispívání usnadnit
