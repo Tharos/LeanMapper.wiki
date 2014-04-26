@@ -49,9 +49,7 @@ class Book extends \LeanMapper\Entity
 ### Definice pomocí přístupových metod
 
 ## Rozhraní entity
-## Úvod do příznaků
 ## Definice vazeb (vztahů mezi entitami) a strategie
-## Definice položek pomocí metod
 ## Příznaky m:passThru, m:enum
 ## Správa jednoduchých M:N vazeb
 
