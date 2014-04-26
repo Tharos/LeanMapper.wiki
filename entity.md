@@ -1,5 +1,54 @@
 # Entity
+
+Entity reprezentují potomci abstraktní třídy ```LeanMapper\Entity```. Ta obsahuje definici magických metod ```__get```, ```__set``` a ```__call```, které usnadňují přístup k položkám entity, a dále obsahuje elementární sadu metod užitečných v různých situacích. V neposlední řadě tato třída udržuje i instanci ```LeanMapper\Row```, která zapouzdřuje vlastní data.
+
+Smyslem entit je reprezentovat v aplikaci *objekty reálného světa* (označované občas honosněji jako *doménové objekty*, kde *doménou* rozumíme oblast zájmu naší aplikace). Dobře se smysl entit vysvětluje názorně: s čím bude operovat náš informační systém pro knihovnu? Určitě s knihami. A také s čtenáři, autory knih, výpůjčkami… a tato **podstatná jména** už nám přímo napovídají, jaké budeme mít v aplikaci entity: ```Book```, ```Author```, ```Borrowing``` a určitě by vás napadly i další.
+
+Důležité je, že tyto doménové objekty mají několik typických rysů:
+
+- Mají jasně dané veřejné API (včetně tzv. položek, viz další bod), jsou zvenčí nenarušitelné a dokonale zapouzdřené. To by mělo platit pro všechny objekty v OOP, ale řekněme, že pro entity to platí obzvlášť. Tím nám totiž chrání konzistenci dat.
+
+- Objekty si v OOP až na pár výjimek udržují stav. Entity si svůj stav udržují především v něčem, čemu budeme říkat *položky*. Každý *objekt reálného světa* má určité vlastnosti, které u něj v aplikaci potřebujeme sledovat. Například u autora nás může zajímat jeho jméno, příjmení, webové stránky, u knihy její název, počet kusů na skladě a dalo by se dlouze pokračovat. A právě tyto informace uchováváme v položkách. Každá položka má svůj název, typ a běžně i řadu dalších pravidel pro práci s ní.
+
+- Jejich stav je persistentní. V době, kdy váš PHP skript už dávno skončil, stav vašich entit nadále přežívá uložen v databázi (nebo jiném úložišti) a jakmile je zapotřebí, je z databáze opět načten do operační paměti. *Persistovat entitu* v terminologii Lean Mapperu znamená uložit její aktuální stav do úložiště.
+
+- Mohou plně využívat potenciálu OOP. Kromě stavu v položkách mohou samozřejmě obsahovat i metody, které jej mění, a je-li k tomu důvod, mohou i posílat zprávy jiným objektům. To, co by entita *ještě měla* a *už neměla* dělat, je nad rámec quick startu a budeme se tím hlouběji zabývat v podrobné dokumentaci.
+
 ## Definice položek
+
+Položky entity lze nadefinovat dvěma způsoby: pomocí *anotací* a pomocí *přístupových metod*.
+
+### Definice pomocí anotací
+
+Preferovaným (a nejstručnějším) způsobem, jak nadefinovat položky entity, je pomocí anotací. Tímto způsobem lze běžně nadefinovat naprostou většinu položek i vazeb. Pomocí přístupových metod má obvykle smysl definovat pouze takové položky, které jsou natolik specifické, že bychom si u nich s anotacemi z důvodu jejich omezené vyjadřovací schopnosti nevystačili.
+
+Možnosti anotací nejsnáze popíšeme ukázkou:
+
+```php
+<php
+
+namespace Model\Entity;
+
+use DateTime as PlaceInTime;
+
+/**
+ * @property int $id
+ * @property PlaceInTime $published
+ * @property Author $author m:hasOne
+ * @property Author $reviewer m:hasOne(reviewer_id)
+ * @property Tag $tags m:hasMany
+ * @property string $title
+ * @property string|null $description
+ * @property bool $available = false
+ */
+class Book extends \LeanMapper\Entity
+{
+}
+```
+
+### Definice pomocí přístupových metod
+
+## Rozhraní entity
 ## Rozhraní entity
 ## Úvod do příznaků
 ## Definice vazeb (vztahů mezi entitami) a strategie
