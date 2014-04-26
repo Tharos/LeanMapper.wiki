@@ -49,7 +49,6 @@ class Book extends \LeanMapper\Entity
 ### Definice pomocí přístupových metod
 
 ## Rozhraní entity
-## Rozhraní entity
 ## Úvod do příznaků
 ## Definice vazeb (vztahů mezi entitami) a strategie
 ## Definice položek pomocí metod
