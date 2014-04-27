@@ -80,7 +80,7 @@ U této položky jsme poprvé použili sufix `|null` u definice typu, který ř�
 Položka s názem `tags` je zajímavá dvěmi věcmi: sufixem `[]` v definici typu, který říká, že položka obsahuje pole instancí `Tag` (anebo volitelně nějakou kolekci instancí `Tag`) instancí `Tag`, a také je zajímavá příznakem `m:hasMany`, který definuje M:N vazbu mezi entitami `Book` a `Tag`.
 
 ```
-@property string $title
+@property string $title  Name of the book
 ```
 
 Položka s názvem `title` bude obsahovat textovou hodnotu. Dovětek `Name of the book` je prostý komentář, nemá žádný speciální význam. Obecně jakýkoliv text, který se nachází za definicí názvu položky (respektive za výchozí hodnotou, je-li přítomná, viz dále) a není příznakem (tj. nezačíná prefixem `m:`) plní funkci komentáře. Komentář se může nacházet i mezi příznaky. Neplatí, že komentářem musí definice položky končit.
