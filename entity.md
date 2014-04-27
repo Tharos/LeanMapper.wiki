@@ -35,16 +35,61 @@ use DateTime as PlaceInTime;
  * @property int $id
  * @property PlaceInTime $published
  * @property Author $author m:hasOne
- * @property Author $reviewer m:hasOne(reviewer_id)
- * @property Tag $tags m:hasMany
- * @property string $title
- * @property string|null $description
- * @property bool $available = false
+ * @property Author|null $reviewer m:hasOne(reviewer_id)
+ * @property Tag[] $tags m:hasMany
+ * @property string $title  Name of the book
+ * @property-read bool $available = false
  */
 class Book extends \LeanMapper\Entity
 {
 }
 ```
+
+Položky se definují pomocí PHPDoc anotací `property` a `property-read` (položka pouze pro čtení). Popišme si položky entity `Book`:
+
+```
+@property int $id
+```
+
+Položka s názvem `id`, která bude obsahovat celočíselnou hodnotu. K její hodnotě půjde přistupovat pomocí `$book->id` nebo voláním `$book->getId()` (API entit se budeme podrobněji věnovat později v dokumentaci (TODO: odkaz)).
+
+```
+@property PlaceInTime $published
+```
+
+Položka s názvem `published`, která bude obsahovat instanci `DateTime` (viz `use` ještě před PHPDoc komentářem).
+
+```
+@property Author $author m:hasOne
+```
+
+Položka s názvem `author`, která bude obsahovat instanci `Author`. Pomocí tzv. příznaku `m:hasOne` definujeme 1:N vazbu mezi entitami `Author` a `Book`. Příznakům se budeme podrobněji věnovat později v dokumentaci (TODO: odkaz).
+
+```
+@property Author|null $reviewer m:hasOne(reviewer_id)
+```
+
+Položka s názvem `reviewer`, která bude obsahovat instanci `Author` nebo `null`. Opět jsme použili příznak `m:hasOne` pro definici 1:N vazby, jen jsme navíc u této položky upřesnili, jaký sloupec v relaci tento vztah realizuje.
+
+U této položky jsme poprvé použili sufix `|null` u definice typu, který říká, že položka může obsahovat také `null` (je „nullable“). Lean Mapper samozřejmě rozumí i sufixu `|NULL` a stejná vlastnost může být zapsána i pomocí prefixu `null|`, takže zafunguje i `null|Author`. Můžete zkrátka použít takový styl, na jaký jste v PHP zvyklí.
+
+```
+@property Tag[] $tags m:hasMany
+```
+
+Položka s názem `tags` je zajímavá dvěmi věcmi: sufixem `[]` v definici typu, který říká, že položka obsahuje pole instancí `Tag` (anebo volitelně nějakou kolekci instancí `Tag`) instancí `Tag`, a také je zajímavá příznakem `m:hasMany`, který definuje M:N vazbu mezi entitami `Book` a `Tag`.
+
+```
+@property string $title
+```
+
+Položka s názvem `title` bude obsahovat textovou hodnotu. Dovětek `Name of the book` je prostý komentář, nemá žádný speciální význam. Obecně jakýkoliv text, který se nachází za definicí názvu položky (respektive za výchozí hodnotou, je-li přítomná, viz dále) a není příznakem (tj. nezačíná prefixem `m:`) plní funkci komentáře. Komentář se může nacházet i mezi příznaky. Neplatí, že komentářem musí definice položky končit.
+
+```
+@property-read bool $available = false
+```
+
+Položka s názvem `available` bude obsahovat logickou hodnotu a je zajímavá tím, že má nadefinovanou výchozí hodnotu `false`. Takto přirozeně lze v Lean Mapperu nadefinovat výchozí hodnotu nějaké položky. Podrobněji se tomuto tématu budeme věnovat později (TODO: odkaz).
 
 ### Definice pomocí přístupových metod
 
