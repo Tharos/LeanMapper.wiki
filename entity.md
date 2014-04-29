@@ -95,6 +95,26 @@ Položka s názvem `available` bude obsahovat logickou hodnotu a je zajímavá t
 
 -----
 
+O tom, jak se definují položky pomocí anotací, jsme si udělali velmi dobrou představu. Na závěr si už jen ukažme pár **nesprávných** definic:
+
+```php
+<php
+
+namespace Model\Entity;
+
+/**
+ * @property int[] $id     Kolekce základních typů nejsou podporovány
+ * @property Author m:hasOne $author     Nesprávné umístění příznaku (musí být až za názvem položky a případnou výchozí hodnotou)
+ * @property PlaceInTime $published = new DateTime     Podporovány jsou pouze jednoduché výchozí hodnoty (pro jiné použijte metodu Entity::initDefaults)
+ * @property $author     Chybí definice typu
+ * @property Author|string $reviewer     Nesprávná definice typu, operátor | lze použít pouze v kombinaci s NULL
+ * @property Tag[] $tags m:hasMany m:hasOne     Nesprávné použití příznaků, nedává smysl
+ */
+class Book extends \LeanMapper\Entity
+{
+}
+```
+
 ### Definice pomocí přístupových metod
 
 
