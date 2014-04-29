@@ -65,6 +65,8 @@ Položka s názvem `published`, která bude obsahovat instanci `DateTime` (viz `
 
 Položka s názvem `author`, která bude obsahovat instanci `Author`. Pomocí tzv. příznaku `m:hasOne` definujeme 1:N vazbu mezi entitami `Author` a `Book`. Příznakům se budeme podrobněji věnovat později v dokumentaci (TODO: odkaz).
 
+> Příznaky jsou textové fragmenty ve formátu `m:<name>[(<parameters>)]`, které se v anotacích používají pro nějaké speciální účely. Lean Mapper interně rozumí celkem osmi druhům příznaků (`hasOne`, `hasMany`, `belongsToOne`, `belongsToMany`, `useMethods`, `filter`, `passThru` a `enum`), jejichž význam si podrobně popíšeme v relevantních částech dokumentace, plus Lean Mapper umožňuje definici vlastních příznaků pro vaše vlastní, specifické účely.
+
 ```
 @property Author|null $reviewer m:hasOne(reviewer_id)
 ```
@@ -91,7 +93,11 @@ Položka s názvem `title` bude obsahovat textovou hodnotu. Dovětek `Name of th
 
 Položka s názvem `available` bude obsahovat logickou hodnotu a je zajímavá tím, že má nadefinovanou výchozí hodnotu `false`. Takto přirozeně lze v Lean Mapperu nadefinovat výchozí hodnotu nějaké položky. Podrobněji se tomuto tématu budeme věnovat později (TODO: odkaz).
 
+-----
+
 ### Definice pomocí přístupových metod
+
+
 
 ## Rozhraní entity
 ## Definice vazeb (vztahů mezi entitami) a strategie
