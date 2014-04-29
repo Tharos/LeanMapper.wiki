@@ -105,7 +105,7 @@ namespace Model\Entity;
 /**
  * @property int[] $id     Takováto definice kolekcí základního typu není podporována, použijte array
  * @property Author m:hasOne $author     Nesprávné umístění příznaku (musí být až za názvem položky a případnou výchozí hodnotou)
- * @property PlaceInTime $published = new DateTime     Podporovány jsou pouze jednoduché výchozí hodnoty (pro jiné použijte metodu Entity::initDefaults)
+ * @property DateTime $published = new DateTime     Podporovány jsou pouze jednoduché výchozí hodnoty (pro jiné použijte metodu Entity::initDefaults)
  * @property $author     Chybí definice typu
  * @property Author|string $reviewer     Nesprávná definice typu, operátor | lze použít pouze v kombinaci s NULL
  * @property Tag[] $tags m:hasMany m:hasOne     Nesprávné použití příznaků, nedává smysl
