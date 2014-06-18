@@ -64,7 +64,7 @@ parameters:
 
 services:
 	# registrace Lean Mapperu
-	- LeanMapper\Connection(%leanmapper%);
+	- LeanMapper\Connection(%leanmapper%)
 	- LeanMapper\DefaultMapper
 	- LeanMapper\DefaultEntityFactory
 
