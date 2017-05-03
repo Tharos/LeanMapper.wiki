@@ -16,7 +16,7 @@ Podle nejlepšího vědomí a svědomí. :)
 
 - Některé stránky již obsahují nástřel struktury v podobě nadpisů. Silně doporučuji u takových stránek předpřipravenou strukturu respektovat.
 
-- Některé stránky mohou kromě nástřelu struktury obsahovat i nástřely obsahů (vodíka, o čem by daná část stránky zhruba mohla pojednávat). Tato vodítka se na první pohled liší od skutečného obsahu, a tak je po jeho doplnění klidně mažte.
+- Některé stránky mohou kromě nástřelu struktury obsahovat i nástřely obsahů (vodítka, o čem by daná část stránky zhruba mohla pojednávat). Tato vodítka se na první pohled liší od skutečného obsahu, a tak je po jeho doplnění klidně mažte.
 
 - Nemějte obavy vytvářet ve Wiki další stránky, je-li k tomu rozumný důvod. V ukázkách použití se to dokonce předpokládá.
 
